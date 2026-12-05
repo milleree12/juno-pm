@@ -39,7 +39,9 @@ Juno should pull from the source data/systems on an hourly basis and ensure it i
 
 - Read feedback from various sources via API calls (Jira, email, slack, google drive)
 - Read company documentation (Strategy, Roadmap, Sales Pipeline)
+- Group various feedback into features or bugs
 - Draft Prioritized list of feedback for human review
+- Document source for all prioritized items
 
 **Deliberate omissions**
 
